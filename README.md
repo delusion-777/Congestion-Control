@@ -10,10 +10,10 @@ This repository contains the complete implementation of a **Congestion-Control A
 ---
 
 ## Project By
-**Kawshik Kumar Paul**  
-Undergraduate Student  
-BUET CSE ’17  
-kawshikbuet17@gmail.com
+M Jaswanth Satya Praneeth M
+jaswaanthsatyapraneeth@gmail.com
+CSE-AI&ML
+GVPCE
 
 ## Supervised By
 **Md. Tareq Mahmood**  
@@ -475,7 +475,7 @@ simulating tool. It was difficult to work with for the first time, but
 with the co-operations of peers and supervisors, NS3 experience has gone
 well. Hope to work on computer networks in future.\
 Source codes of this project is available in my Github Repository.
-<https://github.com/kawshikbuet17/Congestion-Control-AODV>
+
 
 References
 ==========
